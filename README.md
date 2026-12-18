@@ -387,21 +387,6 @@ GEMINI_MODEL=gemini-3.5-flash-lite
 
 If deployment fails, inspect the Vercel Build Logs, fix the issue locally, run lint and build again, push the correction, and redeploy.
 
-## 14. Demo Walkthrough
-
-Record a 3–5 minute screen recording demonstrating the main application workflow.
-
-1. Introduce RequestFlow and its technology stack.
-2. Sign in as a Creator.
-3. Demonstrate AI-assisted request drafting using Gemini.
-4. Review and edit the extracted title, description, category, and priority.
-5. Create and submit a request.
-6. Sign out and sign in as a Reviewer.
-7. Open the review queue and approve or reject a submitted request.
-8. Sign back in as Creator and show the updated request status.
-9. Briefly explain server-side role checks, Zod validation, Supabase, and atomic workflow transitions.
-
-Do not show API keys, passwords, service-role credentials, or other sensitive information in the recording. Upload the recording to a shareable location, such as Google Drive, and provide the video link if requested by the recruiter.
 
 ## 15. Assumptions and Design Decisions
 
@@ -417,7 +402,7 @@ Do not show API keys, passwords, service-role credentials, or other sensitive in
 - Manual request creation does not depend on AI availability.
 - Comments, attachments, audit history, and advanced analytics are outside the implemented scope.
 
-## 16. Submission Checklist
+## 15. Submission Checklist
 
 - [ ] Public GitHub repository is accessible.
 - [ ] README contains installation instructions and design assumptions.
@@ -427,13 +412,6 @@ Do not show API keys, passwords, service-role credentials, or other sensitive in
 - [ ] Supabase-backed deployment is working.
 - [ ] Creator and Reviewer workflows have been tested.
 - [ ] Gemini extraction works in the deployed application.
-- [ ] Demo video has been recorded, if required.
-
-### Submission Details
-
-- **GitHub Repository:** Add your public repository URL.
-- **Live Deployment:** Add your Vercel URL.
-- **Demo Video:** Add your shareable recording link, if requested.
 
 ---
 
